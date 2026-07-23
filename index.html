@@ -2,6 +2,7 @@
 <html>
 <head>
     <title>Event Registration Form</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
@@ -9,20 +10,20 @@
 
 <form action="success.html" method="GET">
 
-    Name:
+     <label>Name:</label>
     <input type="text" name="username" required>
     <br><br>
-
-    Mobile:
+  
+    <label>Mobile:</label>
     <input type="text" name="mobile" required>
     <br><br>
-
-    Gender:
+   
+    <label>Gender:</label>
     <input type="radio" name="gender" value="Male" required> Male
     <input type="radio" name="gender" value="Female"> Female
     <br><br>
 
-    Department:
+     <label>Department:</label>
     <select name="department" required>
         <option value="CSE">CSE</option>
         <option value="ECE">ECE</option>
@@ -31,7 +32,7 @@
         <option value="Civil">Civil</option>
     </select>
     <br><br>
-
+    
     <input type="submit" value="Register">
 
 </form>
